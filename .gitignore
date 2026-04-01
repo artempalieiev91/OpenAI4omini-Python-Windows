@@ -1,0 +1,6 @@
+.env
+__pycache__/
+*.pyc
+debug_log.txt
+analysis_results.xlsx
+input.xlsx

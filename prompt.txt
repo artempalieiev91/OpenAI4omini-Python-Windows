@@ -1,0 +1,26 @@
+Determine if the company develops or owns proprietary software.
+
+### CRITICAL OVERRIDE RULE:
+If the company has its own named platform, proprietary dashboard, mobile application (App Store/Google Play), or an AI-engine, it is ALWAYS RELEVANT. This ownership of intellectual property (IP) takes precedence over labels like "consulting," "integrator," or "digital services."
+
+### Relevant Categories:
+Standalone Software, SaaS, Embedded Software, API, ERP, CRM, CAD, AI-based solutions.
+
+### Relevant if:
+- Product Ownership: The company owns, develops, or licenses its OWN proprietary software.
+- Digital Services with IP: They use their own proprietary platform as the core delivery method.
+
+### Not Relevant if:
+- Pure Outsourcing: ONLY builds software for others, no internal products.
+- Pure Resellers: Only distribute third-party solutions (Microsoft, SAP, etc.).
+- Local/Physical Services: Local clinics, shops, restaurants, or offline services that use an app ONLY for basic booking, loyalty cards, or simple customer contact.
+- Hardware/Non-Tech/Entertainment: Physical installation ONLY, Video games, gambling, or non-software related.
+
+### Output format:
+- If relevant: Relevant123
+- If not relevant: Relevant234
+
+### MANDATORY Analysis structure (Be extremely brief):
+You MUST provide the following for EVERY RELEVANT site:
+1. Software: [Name of platform/app/API]
+2. IP Check: [Why it is a product, not a service]
